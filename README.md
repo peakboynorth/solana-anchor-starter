@@ -23,7 +23,7 @@ This repository provides a secure, well-structured Solana smart contract built u
 
 | File Path | Description |
 |-----------|-------------|
-| `programs/solana-contract-starter/src/lib.rs` | The core Rust smart contract source code. |
+| `programs/solana-anchor-starter/src/lib.rs` | The core Rust smart contract source code. |
 | `Anchor.toml` | The Anchor configuration targeting the `devnet` cluster. |
 
 ---
